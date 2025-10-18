@@ -35,7 +35,7 @@ app.post('/adduser', async (req, res) => {
 
 
 app.post('/login', async (req, res) => {
-  generarPDF();
+  //generarPDF();
   const { usuarion, contraseña } = req.body;
   try {
     const usuario = await Usuario.findOne({

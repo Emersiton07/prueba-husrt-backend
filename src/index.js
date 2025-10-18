@@ -11,6 +11,7 @@ const equipo = require('./../routes/biomedica/equipoRoutes');
 const sede = require('./../routes/general/sedeRoutes');
 const sequelize = require('./../config/configDb');
 const tipoEquipo = require('../routes/general/tipoEquipoRouter');
+const checkReport = require('../routes/general/checkReportRouter');
 
 
 app.use(morgan('dev'));
@@ -25,6 +26,7 @@ app.use(equipo, checkToken);
 app.use(sede, checkToken);
 app.use(servicios, checkToken);
 app.use(tipoEquipo, checkToken);
+app.use(checkReport, checkToken);
 
 
 sequelize.sync()

@@ -15,7 +15,7 @@ router.get('/equipos', async (req, res) => {
                 { model: TipoEquipo, as: 'tipoEquipos' },
                 { model: Servicio, as: 'servicios' },
                 { model: Sede, as: 'sedes' },
-                { model: Responsable, as: 'responsables' }
+                //{ model: Responsable, as: 'responsables' } NO EXISTE RELACIONES EN LA DB ENTRE RESPONSABLE Y EQUIPO POR LO CUAL QUITO ESA RELACIÓN
             ],
             order: [['serie', 'ASC']]
         });
